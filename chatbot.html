@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat</title>
+    <link rel="stylesheet" href="chatbot.css">
+</head>
+<body>
+
+    <div id="app-container">
+ 
+        <header id="top-bar">
+            <h1 id="app-title">My AI🤚</h1>
+            <button class="reset-btn">Reset</button>
+        </header>
+
+        
+        <main id="chat-container">
+            <div id="welcome-screen">
+                <h2 id="welcome-heading">What can I help with?</h2>
+            </div>
+
+      
+          
+            <div id="messages-list">
+
+            <div id="loading" class="loading hidden">
+
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+
+
+            </div>
+        </main>
+
+      
+        <footer id="input-area">
+            <form id="chat-form">
+                <input 
+                    type="text" 
+                    id="message-input" 
+                    placeholder="Ask anything..." 
+                    autocomplete="off"
+                >
+                <button type="submit" id="send-button">↑</button>
+            </form>
+        </footer>
+    </div>
+
+
+    <!-- Markdown parser -->
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+<!-- HTML sanitizer -->
+<script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+
+    <script src="chatbot.js"></script>
+</body>
+</html>
